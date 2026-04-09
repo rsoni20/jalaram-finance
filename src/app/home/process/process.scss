@@ -1,0 +1,47 @@
+@use '../../../styles/variables.scss' as *;
+.process-section {
+  padding: 70px 0;
+  background: #ffffff;
+}
+
+/* Card */
+.process-card {
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,0.06);
+  height: 100%;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: rgba(0,0,0,0.12);
+  }
+
+  h6 {
+    font-weight: 600;
+    margin-top: 12px;
+    margin-bottom: 8px;
+  }
+
+  p {
+    font-size: 13px;
+    color: #555;
+    margin: 0;
+  }
+}
+
+/* Icon */
+.process-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba($primary, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+
+  i {
+    font-size: 18px;
+    color: $primary;
+  }
+}

@@ -1,0 +1,54 @@
+// 🎯 Theme Colors (Bootstrap Overrides Only)
+
+$primary: #1e3a5f;     // Trust blue (main brand)
+$secondary: #c9a227;   // Gold (premium accent)
+
+$success: #2e7d32;
+$danger: #d32f2f;
+$warning: #ed6c02;
+$info: #2a7de1;
+
+$light: #f5f7fa;
+$white: #ffffff;
+
+$dark: #1a1a1a;
+
+.section{
+    padding: 80px 0;
+}
+
+.section-1{
+    background: $light;
+}
+
+.section-2{
+    background: $white;
+}   
+
+
+/* Heading */
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  font-size: 15px;
+  color: #666;
+  margin-top: 8px;
+}
+
+.page-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: $dark;
+}
+
+.page-subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-top: 12px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}

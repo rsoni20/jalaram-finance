@@ -1,0 +1,59 @@
+@use '../../../styles/variables.scss' as *;
+
+/* Logo */
+.footer-logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Text */
+.footer-text {
+  font-size: 14px;
+  color: #aaa;
+  margin-top: 10px;
+}
+
+/* Titles */
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+/* Links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  a {
+    text-decoration: none;
+    color: #bbb;
+    font-size: 14px;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+}
+
+/* Contact */
+.footer-contact {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #bbb;
+
+
+}
+
+/* Bottom */
+.footer-bottom {
+  font-size: 13px;
+  color: #888;
+}

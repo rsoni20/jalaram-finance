@@ -1,0 +1,37 @@
+@use '../../../styles/variables.scss' as *;
+.contact-info {
+  padding: 60px 0;
+}
+
+.contact-card {
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,0.06);
+  background: #fff;
+
+  h6 {
+    font-weight: 600;
+    margin-top: 10px;
+  }
+
+  p {
+    font-size: 14px;
+    color: #555;
+    margin: 0;
+  }
+}
+
+.contact-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba($primary, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+
+  i {
+    color: $primary;
+  }
+}

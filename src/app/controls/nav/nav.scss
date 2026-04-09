@@ -1,0 +1,97 @@
+@use '../../../styles/variables.scss' as *;
+
+/* Navbar */
+.navbar {
+  padding: 10px 0;
+  background: #ffffff;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+/* Brand */
+.navbar-brand small {
+  font-size: 11px;
+  opacity: 0.6;
+}
+
+/* Nav Links */
+.nav-link {
+  font-weight: 500;
+  color: $dark;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    color: $primary;
+    background: rgba($primary, 0.06);
+  }
+}
+
+.nav-link[ngbDropdownToggle] {
+  cursor: pointer;
+}
+
+/* optional but recommended */
+.nav-link[ngbDropdownToggle]:hover {
+  color: $primary;
+}
+
+/* Active */
+.nav-link.active,
+.nav-item.active > .nav-link {
+  color: $primary;
+  font-weight: 600;
+  background: rgba($primary, 0.08);
+}
+
+/* Dropdown */
+.dropdown-menu-custom {
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 8px;
+  padding: 6px;
+  min-width: 220px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  margin-top: 6px;
+}
+
+.dropdown-menu-custom a {
+  border-radius: 6px;
+  padding: 10px 12px;
+  transition: background 0.2s ease;
+}
+
+.dropdown-menu-custom a:hover {
+  background: rgba($primary, 0.06);
+  color: $dark;
+}
+
+.dropdown-menu-custom small {
+  font-size: 12px;
+}
+
+/* Buttons */
+.btn-primary {
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.btn-light {
+  background: #f8f9fa;
+  border-radius: 6px;
+}
+
+/* Offcanvas */
+.offcanvas {
+  width: 280px;
+}
+
+.offcanvas .nav-link {
+  font-size: 15px;
+}
+
+/* Mobile */
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    align-items: flex-start;
+  }
+}

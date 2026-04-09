@@ -1,0 +1,46 @@
+@use '../../../styles/variables.scss' as *;
+
+
+
+/* Card */
+.trust-card {
+  padding: 20px;
+  border-radius: 10px;
+  background: $white;
+  border: 1px solid rgba(0,0,0,0.06);
+  height: 100%;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: rgba(0,0,0,0.12);
+  }
+
+  h6 {
+    font-weight: 600;
+    margin-top: 12px;
+    margin-bottom: 8px;
+  }
+
+  p {
+    font-size: 13px;
+    color: #555;
+    margin: 0;
+  }
+}
+
+/* Icon */
+.trust-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba($primary, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+
+  i {
+    font-size: 18px;
+    color: $primary;
+  }
+}
