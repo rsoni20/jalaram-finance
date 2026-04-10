@@ -22,6 +22,6 @@ export const routes: Routes = [
 
   {
     path: 'buyer-loans',
-    loadComponent: () => import('./builder/builder').then((m) => m.Builder),
+    loadComponent: () => import('./buyer/buyer').then((m) => m.Buyer),
   },
 ];
